@@ -1,0 +1,6 @@
+{
+  "name":"digital-house-tax-system",
+  "private":true,
+  "scripts":{"dev":"npm run dev --prefix server","start":"npm run start --prefix server","build":"npm run build --prefix client","seed":"npm run seed --prefix server"},
+  "devDependencies":{"concurrently":"^9.2.1"}
+}
